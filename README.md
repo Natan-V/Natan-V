@@ -10,7 +10,4 @@
 - Problem solving
 - Communication
 
-**Goals:**
-- Data structures & algorithms
-- C
-- C++
+
