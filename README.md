@@ -4,7 +4,7 @@
 
 **Skills:**
 - Java
-- Python
+- C
 - Object-oriented programming
 - Teamwork
 - Problem solving
